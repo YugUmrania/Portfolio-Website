@@ -4,11 +4,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yug Umrania | Aspiring AI/ML Engineer</title>
+    <title>Yug Umrania | AI/ML Engineering Student</title>
 
     <!-- SEO Meta Tags -->
     <meta name="description"
-        content="Yug Umrania - CSE Student at DEPSTAR (CHARUSAT), Aspiring AI/ML Engineer, Data Science Enthusiast. View projects, skills, and certificates.">
+        content="Yug Umrania - CSE Student at DEPSTAR (CHARUSAT), AI/ML Engineering Student, Data Science Enthusiast. View projects, skills, and certificates.">
     <meta name="keywords"
         content="Yug Umrania, AI/ML, Data Science, Machine Learning, Portfolio, CSE, CHARUSAT, Developer">
     <meta name="author" content="Yug Umrania">
@@ -17,41 +17,79 @@
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://yugumrania.netlify.app/">
-    <meta property="og:title" content="Yug Umrania | Aspiring AI/ML Engineer">
+    <meta property="og:title" content="Yug Umrania | AI/ML Engineering Student">
     <meta property="og:description"
-        content="CSE Student at DEPSTAR (CHARUSAT), Aspiring AI/ML Engineer, Data Science Enthusiast. View projects, skills, and certificates.">
+        content="CSE Student at DEPSTAR (CHARUSAT), AI/ML Engineering Student, Data Science Enthusiast. View projects, skills, and certificates.">
     <meta property="og:image" content="https://yugumrania.netlify.app/assets/images/profile.jpeg.webp">
 
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://yugumrania.netlify.app/">
-    <meta property="twitter:title" content="Yug Umrania | Aspiring AI/ML Engineer">
+    <meta property="twitter:title" content="Yug Umrania | AI/ML Engineering Student">
     <meta property="twitter:description"
-        content="CSE Student at DEPSTAR (CHARUSAT), Aspiring AI/ML Engineer, Data Science Enthusiast.">
+        content="CSE Student at DEPSTAR (CHARUSAT), AI/ML Engineering Student, Data Science Enthusiast.">
     <meta property="twitter:image" content="https://yugumrania.netlify.app/assets/images/profile.jpeg.webp">
 
     <!-- Canonical URL -->
     <link rel="canonical" href="https://yugumrania.netlify.app/">
     <link rel="icon" type="image/svg+xml" href="yu-favicon.svg">
     <link rel="apple-touch-icon" href="yu-favicon.svg">
-    <!-- Google Fonts -->
+
+    <!-- Preconnect to font host early (cuts DNS/TLS setup time) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap"
-        rel="stylesheet">
-    <!-- Font Awesome for Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- LCP image: start downloading it before the parser reaches the <img> -->
+    <link rel="preload" as="image" href="assets/images/profile.jpeg.webp"
+        imagesrcset="assets/images/profile-320.webp 320w, assets/images/profile-480.webp 480w, assets/images/profile-640.webp 640w, assets/images/profile.jpeg.webp 800w"
+        imagesizes="(max-width: 900px) 250px, 320px" type="image/webp" fetchpriority="high">
+
+    <!-- Google Fonts: 3 weights total, loaded without blocking the first paint -->
+    <link rel="preload" as="style"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Poppins:wght@700&display=swap"
+        onload="this.rel='stylesheet'">
+    <noscript>
+        <link rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Poppins:wght@700&display=swap">
+    </noscript>
+
     <link rel="stylesheet" href="css/style.css">
+
+    <!-- defer: downloads in parallel and runs after the HTML is parsed (not render-blocking) -->
+    <script src="js/script.js" defer></script>
 </head>
 
 <body>
+    <!-- Inline SVG icon sprite (replaces the Font Awesome CSS + webfont download) -->
+    <svg xmlns="http://www.w3.org/2000/svg" class="icon-sprite" aria-hidden="true" focusable="false">
+        <symbol id="icon-arrow-up" viewBox="0 0 384 512"><!--! Font Awesome Free 6.4.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2023 Fonticons, Inc. --><path d="M214.6 41.4c-12.5-12.5-32.8-12.5-45.3 0l-160 160c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L160 141.2V448c0 17.7 14.3 32 32 32s32-14.3 32-32V141.2L329.4 246.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3l-160-160z"/></symbol>
+        <symbol id="icon-badminton" viewBox="0 0 640 512"><!--! Font Awesome Free 6.4.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2023 Fonticons, Inc. --><path d="M480 288c-50.1 0-93.6 28.8-114.6 70.8L132.9 126.3l.6-.6 60.1-60.1c87.5-87.5 229.3-87.5 316.8 0c67.1 67.1 82.7 166.3 46.8 248.3C535.8 297.6 509 288 480 288zM113.3 151.9L354.1 392.7c-1.4 7.5-2.1 15.3-2.1 23.3c0 23.2 6.2 44.9 16.9 63.7c-3 .2-6.1 .3-9.2 .3H357c-33.9 0-66.5-13.5-90.5-37.5l-9.8-9.8c-13.1-13.1-34.6-12.4-46.8 1.7L152.2 501c-5.8 6.7-14.2 10.7-23 11s-17.5-3.1-23.8-9.4l-32-32c-6.3-6.3-9.7-14.9-9.4-23.8s4.3-17.2 11-23l66.6-57.7c14-12.2 14.8-33.7 1.7-46.8l-9.8-9.8c-24-24-37.5-56.6-37.5-90.5v-2.7c0-22.8 6.1-44.9 17.3-64.3zM480 320a96 96 0 1 1 0 192 96 96 0 1 1 0-192z"/></symbol>
+        <symbol id="icon-bolt" viewBox="0 0 448 512"><!--! Font Awesome Free 6.4.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2023 Fonticons, Inc. --><path d="M349.4 44.6c5.9-13.7 1.5-29.7-10.6-38.5s-28.6-8-39.9 1.8l-256 224c-10 8.8-13.6 22.9-8.9 35.3S50.7 288 64 288H175.5L98.6 467.4c-5.9 13.7-1.5 29.7 10.6 38.5s28.6 8 39.9-1.8l256-224c10-8.8 13.6-22.9 8.9-35.3s-16.6-20.7-30-20.7H272.5L349.4 44.6z"/></symbol>
+        <symbol id="icon-brain" viewBox="0 0 512 512"><!--! Font Awesome Free 6.4.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2023 Fonticons, Inc. --><path d="M184 0c30.9 0 56 25.1 56 56V456c0 30.9-25.1 56-56 56c-28.9 0-52.7-21.9-55.7-50.1c-5.2 1.4-10.7 2.1-16.3 2.1c-35.3 0-64-28.7-64-64c0-7.4 1.3-14.6 3.6-21.2C21.4 367.4 0 338.2 0 304c0-31.9 18.7-59.5 45.8-72.3C37.1 220.8 32 207 32 192c0-30.7 21.6-56.3 50.4-62.6C80.8 123.9 80 118 80 112c0-29.9 20.6-55.1 48.3-62.1C131.3 21.9 155.1 0 184 0zM328 0c28.9 0 52.6 21.9 55.7 49.9c27.8 7 48.3 32.1 48.3 62.1c0 6-.8 11.9-2.4 17.4c28.8 6.2 50.4 31.9 50.4 62.6c0 15-5.1 28.8-13.8 39.7C493.3 244.5 512 272.1 512 304c0 34.2-21.4 63.4-51.6 74.8c2.3 6.6 3.6 13.8 3.6 21.2c0 35.3-28.7 64-64 64c-5.6 0-11.1-.7-16.3-2.1c-3 28.2-26.8 50.1-55.7 50.1c-30.9 0-56-25.1-56-56V56c0-30.9 25.1-56 56-56z"/></symbol>
+        <symbol id="icon-check-circle" viewBox="0 0 512 512"><!--! Font Awesome Free 6.4.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2023 Fonticons, Inc. --><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM369 209L241 337c-9.4 9.4-24.6 9.4-33.9 0l-64-64c-9.4-9.4-9.4-24.6 0-33.9s24.6-9.4 33.9 0l47 47L335 175c9.4-9.4 24.6-9.4 33.9 0s9.4 24.6 0 33.9z"/></symbol>
+        <symbol id="icon-chevron-right" viewBox="0 0 320 512"><!--! Font Awesome Free 6.4.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2023 Fonticons, Inc. --><path d="M310.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-192 192c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L242.7 256 73.4 86.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l192 192z"/></symbol>
+        <symbol id="icon-code" viewBox="0 0 640 512"><!--! Font Awesome Free 6.4.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2023 Fonticons, Inc. --><path d="M392.8 1.2c-17-4.9-34.7 5-39.6 22l-128 448c-4.9 17 5 34.7 22 39.6s34.7-5 39.6-22l128-448c4.9-17-5-34.7-22-39.6zm80.6 120.1c-12.5 12.5-12.5 32.8 0 45.3L562.7 256l-89.4 89.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l112-112c12.5-12.5 12.5-32.8 0-45.3l-112-112c-12.5-12.5-32.8-12.5-45.3 0zm-306.7 0c-12.5-12.5-32.8-12.5-45.3 0l-112 112c-12.5 12.5-12.5 32.8 0 45.3l112 112c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L77.3 256l89.4-89.4c12.5-12.5 12.5-32.8 0-45.3z"/></symbol>
+        <symbol id="icon-envelope" viewBox="0 0 512 512"><!--! Font Awesome Free 6.4.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2023 Fonticons, Inc. --><path d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4c12.1-9.1 19.2-23.3 19.2-38.4c0-26.5-21.5-48-48-48H48zM0 176V384c0 35.3 28.7 64 64 64H448c35.3 0 64-28.7 64-64V176L294.4 339.2c-22.8 17.1-54 17.1-76.8 0L0 176z"/></symbol>
+        <symbol id="icon-external-link-alt" viewBox="0 0 512 512"><!--! Font Awesome Free 6.4.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2023 Fonticons, Inc. --><path d="M352 0c-12.9 0-24.6 7.8-29.6 19.8s-2.2 25.7 6.9 34.9L370.7 96 201.4 265.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L416 141.3l41.4 41.4c9.2 9.2 22.9 11.9 34.9 6.9s19.8-16.6 19.8-29.6V32c0-17.7-14.3-32-32-32H352zM80 32C35.8 32 0 67.8 0 112V432c0 44.2 35.8 80 80 80H400c44.2 0 80-35.8 80-80V320c0-17.7-14.3-32-32-32s-32 14.3-32 32V432c0 8.8-7.2 16-16 16H80c-8.8 0-16-7.2-16-16V112c0-8.8 7.2-16 16-16H192c17.7 0 32-14.3 32-32s-14.3-32-32-32H80z"/></symbol>
+        <symbol id="icon-fire" viewBox="0 0 448 512"><!--! Font Awesome Free 6.4.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2023 Fonticons, Inc. --><path d="M159.3 5.4c7.8-7.3 19.9-7.2 27.7 .1c27.6 25.9 53.5 53.8 77.7 84c11-14.4 23.5-30.1 37-42.9c7.9-7.4 20.1-7.4 28 .1c34.6 33 63.9 76.6 84.5 118c20.3 40.8 33.8 82.5 33.8 111.9C448 404.2 348.2 512 224 512C98.4 512 0 404.1 0 276.5c0-38.4 17.8-85.3 45.4-131.7C73.3 97.7 112.7 48.6 159.3 5.4zM225.7 416c25.3 0 47.7-7 68.8-21c42.1-29.4 53.4-88.2 28.1-134.4c-4.5-9-16-9.6-22.5-2l-25.2 29.3c-6.6 7.6-18.5 7.4-24.7-.5c-16.5-21-46-58.5-62.8-79.8c-6.3-8-18.3-8.1-24.7-.1c-33.8 42.5-50.8 69.3-50.8 99.4C112 375.4 162.6 416 225.7 416z"/></symbol>
+        <symbol id="icon-github" viewBox="0 0 496 512"><!--! Font Awesome Free 6.4.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2023 Fonticons, Inc. --><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></symbol>
+        <symbol id="icon-globe" viewBox="0 0 512 512"><!--! Font Awesome Free 6.4.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2023 Fonticons, Inc. --><path d="M352 256c0 22.2-1.2 43.6-3.3 64H163.3c-2.2-20.4-3.3-41.8-3.3-64s1.2-43.6 3.3-64H348.7c2.2 20.4 3.3 41.8 3.3 64zm28.8-64H503.9c5.3 20.5 8.1 41.9 8.1 64s-2.8 43.5-8.1 64H380.8c2.1-20.6 3.2-42 3.2-64s-1.1-43.4-3.2-64zm112.6-32H376.7c-10-63.9-29.8-117.4-55.3-151.6c78.3 20.7 142 77.5 171.9 151.6zm-149.1 0H167.7c6.1-36.4 15.5-68.6 27-94.7c10.5-23.6 22.2-40.7 33.5-51.5C239.4 3.2 248.7 0 256 0s16.6 3.2 27.8 13.8c11.3 10.8 23 27.9 33.5 51.5c11.6 26 20.9 58.2 27 94.7zm-209 0H18.6C48.6 85.9 112.2 29.1 190.6 8.4C165.1 42.6 145.3 96.1 135.3 160zM8.1 192H131.2c-2.1 20.6-3.2 42-3.2 64s1.1 43.4 3.2 64H8.1C2.8 299.5 0 278.1 0 256s2.8-43.5 8.1-64zM194.7 446.6c-11.6-26-20.9-58.2-27-94.6H344.3c-6.1 36.4-15.5 68.6-27 94.6c-10.5 23.6-22.2 40.7-33.5 51.5C272.6 508.8 263.3 512 256 512s-16.6-3.2-27.8-13.8c-11.3-10.8-23-27.9-33.5-51.5zM135.3 352c10 63.9 29.8 117.4 55.3 151.6C112.2 482.9 48.6 426.1 18.6 352H135.3zm358.1 0c-30 74.1-93.6 130.9-171.9 151.6c25.5-34.2 45.2-87.7 55.3-151.6H493.4z"/></symbol>
+        <symbol id="icon-heart" viewBox="0 0 512 512"><!--! Font Awesome Free 6.4.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2023 Fonticons, Inc. --><path d="M47.6 300.4L228.3 469.1c7.5 7 17.4 10.9 27.7 10.9s20.2-3.9 27.7-10.9L464.4 300.4c30.4-28.3 47.6-68 47.6-109.5v-5.8c0-69.9-50.5-129.5-119.4-141C347 36.5 300.6 51.4 268 84L256 96 244 84c-32.6-32.6-79-47.5-124.6-39.9C50.5 55.6 0 115.2 0 185.1v5.8c0 41.5 17.2 81.2 47.6 109.5z"/></symbol>
+        <symbol id="icon-layer-group" viewBox="0 0 576 512"><!--! Font Awesome Free 6.4.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2023 Fonticons, Inc. --><path d="M264.5 5.2c14.9-6.9 32.1-6.9 47 0l218.6 101c8.5 3.9 13.9 12.4 13.9 21.8s-5.4 17.9-13.9 21.8l-218.6 101c-14.9 6.9-32.1 6.9-47 0L45.9 149.8C37.4 145.8 32 137.3 32 128s5.4-17.9 13.9-21.8L264.5 5.2zM476.9 209.6l53.2 24.6c8.5 3.9 13.9 12.4 13.9 21.8s-5.4 17.9-13.9 21.8l-218.6 101c-14.9 6.9-32.1 6.9-47 0L45.9 277.8C37.4 273.8 32 265.3 32 256s5.4-17.9 13.9-21.8l53.2-24.6 152 70.2c23.4 10.8 50.4 10.8 73.8 0l152-70.2zm-152 198.2l152-70.2 53.2 24.6c8.5 3.9 13.9 12.4 13.9 21.8s-5.4 17.9-13.9 21.8l-218.6 101c-14.9 6.9-32.1 6.9-47 0L45.9 405.8C37.4 401.8 32 393.3 32 384s5.4-17.9 13.9-21.8l53.2-24.6 152 70.2c23.4 10.8 50.4 10.8 73.8 0z"/></symbol>
+        <symbol id="icon-lightbulb" viewBox="0 0 384 512"><!--! Font Awesome Free 6.4.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2023 Fonticons, Inc. --><path d="M272 384c9.6-31.9 29.5-59.1 49.2-86.2l0 0c5.2-7.1 10.4-14.2 15.4-21.4c19.8-28.5 31.4-63 31.4-100.3C368 78.8 289.2 0 192 0S16 78.8 16 176c0 37.3 11.6 71.9 31.4 100.3c5 7.2 10.2 14.3 15.4 21.4l0 0c19.8 27.1 39.7 54.4 49.2 86.2H272zM192 512c44.2 0 80-35.8 80-80V416H112v16c0 44.2 35.8 80 80 80zM112 176c0 8.8-7.2 16-16 16s-16-7.2-16-16c0-61.9 50.1-112 112-112c8.8 0 16 7.2 16 16s-7.2 16-16 16c-44.2 0-80 35.8-80 80z"/></symbol>
+        <symbol id="icon-linkedin" viewBox="0 0 448 512"><!--! Font Awesome Free 6.4.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2023 Fonticons, Inc. --><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"/></symbol>
+        <symbol id="icon-mobile-alt" viewBox="0 0 384 512"><!--! Font Awesome Free 6.4.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2023 Fonticons, Inc. --><path d="M16 64C16 28.7 44.7 0 80 0H304c35.3 0 64 28.7 64 64V448c0 35.3-28.7 64-64 64H80c-35.3 0-64-28.7-64-64V64zM144 448c0 8.8 7.2 16 16 16h64c8.8 0 16-7.2 16-16s-7.2-16-16-16H160c-8.8 0-16 7.2-16 16zM304 64H80V384H304V64z"/></symbol>
+        <symbol id="icon-moon" viewBox="0 0 384 512"><!--! Font Awesome Free 6.4.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2023 Fonticons, Inc. --><path d="M223.5 32C100 32 0 132.3 0 256S100 480 223.5 480c60.6 0 115.5-24.2 155.8-63.4c5-4.9 6.3-12.5 3.1-18.7s-10.1-9.7-17-8.5c-9.8 1.7-19.8 2.6-30.1 2.6c-96.9 0-175.5-78.8-175.5-176c0-65.8 36-123.1 89.3-153.3c6.1-3.5 9.2-10.5 7.7-17.3s-7.3-11.9-14.3-12.5c-6.3-.5-12.6-.8-19-.8z"/></symbol>
+        <symbol id="icon-sun" viewBox="0 0 512 512"><!--! Font Awesome Free 6.4.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2023 Fonticons, Inc. --><path d="M361.5 1.2c5 2.1 8.6 6.6 9.6 11.9L391 121l107.9 19.8c5.3 1 9.8 4.6 11.9 9.6s1.5 10.7-1.6 15.2L446.9 256l62.3 90.3c3.1 4.5 3.7 10.2 1.6 15.2s-6.6 8.6-11.9 9.6L391 391 371.1 498.9c-1 5.3-4.6 9.8-9.6 11.9s-10.7 1.5-15.2-1.6L256 446.9l-90.3 62.3c-4.5 3.1-10.2 3.7-15.2 1.6s-8.6-6.6-9.6-11.9L121 391 13.1 371.1c-5.3-1-9.8-4.6-11.9-9.6s-1.5-10.7 1.6-15.2L65.1 256 2.8 165.7c-3.1-4.5-3.7-10.2-1.6-15.2s6.6-8.6 11.9-9.6L121 121 140.9 13.1c1-5.3 4.6-9.8 9.6-11.9s10.7-1.5 15.2 1.6L256 65.1 346.3 2.8c4.5-3.1 10.2-3.7 15.2-1.6zM160 256a96 96 0 1 1 192 0 96 96 0 1 1 -192 0zm224 0a128 128 0 1 0 -256 0 128 128 0 1 0 256 0z"/></symbol>
+        <symbol id="icon-terminal" viewBox="0 0 576 512"><!--! Font Awesome Free 6.4.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2023 Fonticons, Inc. --><path d="M9.4 86.6C-3.1 74.1-3.1 53.9 9.4 41.4s32.8-12.5 45.3 0l192 192c12.5 12.5 12.5 32.8 0 45.3l-192 192c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L178.7 256 9.4 86.6zM256 416H544c17.7 0 32 14.3 32 32s-14.3 32-32 32H256c-17.7 0-32-14.3-32-32s14.3-32 32-32z"/></symbol>
+        <symbol id="icon-twitter" viewBox="0 0 512 512"><!--! Font Awesome Free 6.5.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. --><path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"/></symbol>
+    </svg>
 
     <!-- Navbar -->
     <nav id="navbar">
         <div class="container nav-container">
             <div class="logo">Yug Umrania</div>
-            <ul class="nav-links">
+            <ul class="nav-links" id="primary-navigation">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
@@ -59,33 +97,38 @@
                 <li><a href="#certificates">Certificates</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
-            <div class="menu-toggle" id="mobile-menu">
+            <button class="menu-toggle" id="mobile-menu" type="button" aria-label="Toggle navigation menu"
+                aria-expanded="false" aria-controls="primary-navigation">
                 <span class="bar"></span>
                 <span class="bar"></span>
                 <span class="bar"></span>
-            </div>
+            </button>
             <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
-                <i class="fas fa-moon"></i>
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-moon"></use></svg>
             </button>
         </div>
     </nav>
 
+    <main id="main-content">
     <!-- Hero Section -->
     <section id="home" class="hero">
         <div class="hero-container">
             <div class="hero-img">
-                <img src="assets/images/profile.jpeg.webp" alt="Yug Umrania">
+                <img src="assets/images/profile.jpeg.webp"
+                    srcset="assets/images/profile-320.webp 320w, assets/images/profile-480.webp 480w, assets/images/profile-640.webp 640w, assets/images/profile.jpeg.webp 800w"
+                    sizes="(max-width: 900px) 250px, 320px" alt="Yug Umrania" width="800" height="800"
+                    loading="eager" fetchpriority="high" decoding="async">
             </div>
             <div class="hero-content">
-                <h1 class="fade-in">Yug Umrania</h1>
-                <h2 class="fade-in"><span id="hero-subtitle"></span><span class="cursor">|</span></h2>
-                <p class="fade-in">CSE Student at DEPSTAR (CHARUSAT) | Exploring Data Science, Machine Learning, AI &
-                    Building Real-World Projects.</p>
-                <div class="hero-btns fade-in">
+                <h1>Yug Umrania</h1>
+                <h2><span id="hero-subtitle">AI/ML Engineering Student</span><span class="cursor" aria-hidden="true">|</span></h2>
+                <p>AI/ML-focused CSE student building end-to-end ML projects. Open to internship opportunities.</p>
+                <div class="hero-btns">
                     <a href="#projects" class="btn btn-primary">View Projects</a>
-                    <a href="assets/resume/Yug_Umrania_Resume_.pdf" class="btn btn-secondary" download>Download Resume</a>
+                    <a href="assets/resume/Yug_Umrania_Resume.pdf" class="btn btn-secondary" download>Download Resume</a>
                 </div>
             </div>
+        </div>
     </section>
 
     <!-- About Me Section -->
@@ -96,51 +139,51 @@
                 <div class="about-card">
                     <p class="about-intro">
                         I'm <span class="highlight">Yug Umrania</span>, a Computer Science Engineering student at
-                        <strong>DEPSTAR, CHARUSAT</strong> — and honestly, my interest in AI/ML was never forced.
-                        It grew naturally from a love of math and logic that I've carried for as long as I can remember.
+                        <strong>DEPSTAR, CHARUSAT</strong>, with a strong interest in machine learning and data science.
+                        My fascination with mathematics and logical problem-solving led me to AI, where those same
+                        patterns are used to build systems that learn from data.
                     </p>
                     <p class="about-intro">
-                        When I realized that the same patterns and reasoning I enjoyed could be used to actually
-                        build intelligent things, the direction became obvious.
+                        I have hands-on experience across the data science workflow: data cleaning, exploratory
+                        analysis, feature engineering, and model building and evaluation. I've applied this to a
+                        used-car price prediction web application.
+                    </p>
+                    <p class="about-intro">
+                        I'm looking for internship opportunities where I can contribute to real ML problems and keep
+                        growing as an engineer.
                     </p>
                 </div>
 
                 <div class="about-highlights">
                     <div class="highlight-item">
-                        <i class="fas fa-brain"></i>
+                        <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-brain"></use></svg>
                         <div>
-                            <h4>The Work</h4>
-                            <p>I've worked through the full Data Science lifecycle — preprocessing messy data, digging
-                                into EDA, building and evaluating models — and already shipped real projects, including
-                                a machine learning web app that predicts used car prices.</p>
+                            <h3>The Work</h3>
+                            <p>I've worked through the full data science lifecycle — preprocessing messy data, exploratory analysis, feature engineering, and model building and evaluation — applied to a used-car price prediction web app.</p>
                         </div>
                     </div>
                     <div class="highlight-item">
-                        <i class="fas fa-fire"></i>
+                        <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-fire"></use></svg>
                         <div>
-                            <h4>What Drives Me</h4>
-                            <p>It's not just writing code that runs — it's the full process: the effort, the
-                                problem-solving, the technology choices, and that moment when the final product does
-                                something meaningful that didn't exist before.</p>
+                            <h3>What Drives Me</h3>
+                            <p>I enjoy the full lifecycle of a project, from understanding the problem and choosing the right approach to delivering a working product that people can use.</p>
                         </div>
                     </div>
                     <div class="highlight-item">
-                        <i class="fas fa-bolt"></i>
+                        <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-bolt"></use></svg>
                         <div>
-                            <h4>The Vision</h4>
-                            <p>I want to build intelligent products and apps that people actually use. Every project I
-                                take on, I push to make it genuinely useful and different — not just another tutorial
-                                clone.</p>
+                            <h3>The Vision</h3>
+                            <p>My goal is to build intelligent, practical applications that solve real problems.</p>
                         </div>
                     </div>
                 </div>
 
                 <div class="about-interests">
-                    <h3><i class="fas fa-heart"></i> When I'm Not Coding</h3>
+                    <h3><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-heart"></use></svg> When I'm Not Coding</h3>
                     <div class="interest-tags">
-                        <span class="interest-tag"><i class="fas fa-badminton"></i> Badminton</span>
-                        <span class="interest-tag"><i class="fas fa-mobile-alt"></i> Tracking Mobile Tech</span>
-                        <span class="interest-tag"><i class="fas fa-lightbulb"></i> Learning New Things</span>
+                        <span class="interest-tag"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-badminton"></use></svg> Badminton</span>
+                        <span class="interest-tag"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-mobile-alt"></use></svg> Following Mobile Tech</span>
+                        <span class="interest-tag"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-lightbulb"></use></svg> Learning New Things</span>
                     </div>
                 </div>
             </div>
@@ -151,14 +194,15 @@
     <section id="skills" class="skills section">
         <div class="container">
             <h2 class="section-title">Technical Skills</h2>
-            <p class="skills-subtitle">A growing foundation in data science and machine learning with hands-on
-                experience in building real-world projects and a strong focus on continuous learning in AI technologies.
+            <p class="skills-subtitle">A foundation in Python, data analysis and machine learning, strengthened
+                through hands-on projects and continuous learning. Currently learning deeper ML with TensorFlow and
+                deploying apps with Flask, Gradio and Streamlit.
             </p>
 
             <div class="skills-grid">
                 <!-- Programming -->
                 <div class="skill-card">
-                    <h3><i class="fas fa-code"></i> Programming</h3>
+                    <h3><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-code"></use></svg> Programming</h3>
                     <ul class="skill-list">
                         <li>
                             <span class="skill-name" data-progress="70">Python</span>
@@ -201,7 +245,7 @@
 
                 <!-- Web Dev -->
                 <div class="skill-card">
-                    <h3><i class="fas fa-globe"></i> Web Development</h3>
+                    <h3><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-globe"></use></svg> Web Development</h3>
                     <ul class="skill-list">
                         <li>
                             <span class="skill-name" data-progress="70">HTML5</span>
@@ -232,7 +276,7 @@
 
                 <!-- Data Science -->
                 <div class="skill-card">
-                    <h3><i class="fas fa-brain"></i> Data Science & AI/ML</h3>
+                    <h3><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-brain"></use></svg> Data Science & AI/ML</h3>
                     <ul class="skill-list">
                         <li>
                             <span class="skill-name" data-progress="75">Data Science Lifecycle</span>
@@ -269,7 +313,7 @@
 
                 <!-- Libraries -->
                 <div class="skill-card">
-                    <h3><i class="fas fa-layer-group"></i> Libraries & Tools</h3>
+                    <h3><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-layer-group"></use></svg> Libraries & Tools</h3>
                     <ul class="skill-list">
                         <li>
                             <span class="skill-name" data-progress="70">Pandas, NumPy</span>
@@ -285,6 +329,30 @@
                         </li>
                         <li>
                             <span class="skill-name" data-progress="50">Scikit-learn</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="50"></div>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="skill-name" data-progress="50">Flask</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="50"></div>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="skill-name" data-progress="50">Gradio</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="50"></div>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="skill-name" data-progress="50">Streamlit</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="50"></div>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="skill-name" data-progress="50">TensorFlow</span>
                             <div class="skill-bar">
                                 <div class="skill-progress" data-progress="50"></div>
                             </div>
@@ -324,27 +392,31 @@
                 <!-- Project 3 - Portfolio -->
                 <div class="project-card">
                     <div class="project-img">
-                        <img src="assets/images/Portfolio_image.png" alt="Portfolio Website">
+                        <img src="assets/images/Portfolio_image.webp" alt="Personal Portfolio Website screenshot"
+                            width="900" height="428" loading="lazy" decoding="async">
                     </div>
                     <div class="project-info">
                         <h3>Personal Portfolio Website</h3>
-                        <p>A responsive personal portfolio showcasing my skills, projects, and certificates. Currently,
-                            you are viewing the live production of it.</p>
+                        <p>A responsive personal portfolio showcasing my skills, projects and certifications.</p>
                         <div class="tech-stack">
                             <span>HTML</span><span>CSS</span><span>JavaScript</span>
                         </div>
                         <div class="project-links">
-                            <a href="https://github.com/YugUmrania/Portfolio-Website" class="btn-small"><i
-                                    class="fab fa-github"></i> GitHub</a>
-                            <a href="javascript:void(0)" onclick="showLiveDemoModal()"
-                                class="btn-small"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            <a href="https://github.com/YugUmrania/Portfolio-Website" class="btn-small"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="View Personal Portfolio Website source code on GitHub"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-github"></use></svg> GitHub</a>
+                            <a href="https://yugumrania.netlify.app/" class="btn-small" target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="Open the live portfolio website"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-external-link-alt"></use></svg> Live Demo</a>
                         </div>
                     </div>
                 </div>
                 <!-- Project 2 -->
                 <div class="project-card">
                     <div class="project-img">
-                        <img src="assets/images/project_cardeal.png" alt="Used Car Prediction Project">
+                        <img src="assets/images/project_cardeal.webp"
+                            alt="Used Car Price Prediction and Insights System screenshot" width="900" height="431"
+                            loading="lazy" decoding="async">
                     </div>
                     <div class="project-info">
                         <h3>Used Car Price Prediction & Insights System</h3>
@@ -355,16 +427,20 @@
                         </div>
                         <div class="project-links">
                             <a href="https://github.com/YugUmrania/Used-Car-Price-Prediction-and-Insights-System"
-                                class="btn-small"><i class="fab fa-github"></i> GitHub</a>
-                            <a href="https://cardealdekho.vercel.app/"
-                                class="btn-small"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                                class="btn-small" target="_blank" rel="noopener noreferrer"
+                                aria-label="View Used Car Price Prediction and Insights System source code on GitHub"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-github"></use></svg> GitHub</a>
+                            <a href="https://cardealdekho.vercel.app/" class="btn-small" target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="Open Used Car Price Prediction and Insights System live demo"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-external-link-alt"></use></svg> Live Demo</a>
                         </div>
                     </div>
                 </div>
                 <!-- Project 1 -->
                 <div class="project-card">
                     <div class="project-img">
-                        <img src="assets/images/E_Commerce.png" alt="Inventory Management Project">
+                        <img src="assets/images/E_Commerce.png"
+                            alt="E-Commerce Inventory Management System screenshot" width="615" height="356"
+                            loading="lazy" decoding="async">
                     </div>
                     <div class="project-info">
                         <h3>E-Commerce Inventory Management System</h3>
@@ -375,7 +451,8 @@
                         </div>
                         <div class="project-links">
                             <a href="https://github.com/YugUmrania/E---Commerce-Inventory-Management-System"
-                                class="btn-small"><i class="fab fa-github"></i> GitHub</a>
+                                class="btn-small" target="_blank" rel="noopener noreferrer"
+                                aria-label="View E-Commerce Inventory Management System source code on GitHub"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-github"></use></svg> GitHub</a>
                         </div>
                     </div>
                 </div>
@@ -387,165 +464,60 @@
     <section id="certificates" class="certificates section">
         <div class="container">
             <h2 class="section-title">Certificates</h2>
-            <div class="cert-filter">
-                <button class="filter-btn active" data-filter="all">All</button>
-                <button class="filter-btn" data-filter="coursera">Coursera</button>
-                <button class="filter-btn" data-filter="events">Events</button>
-                <button class="filter-btn" data-filter="others">Others</button>
-            </div>
             <div class="cert-grid">
-                <!-- Coursera Certificates -->
-                <div class="cert-card" data-category="coursera">
-                    <img src="assets/images/certificates/Coursera/C_for_Everyone.png.webp" loading="lazy"
-                        alt="C for Everyone" onclick="openLightbox(this)">
-                    <div class="cert-name">C for Everyone</div>
+                <div class="cert-card">
+                    <img src="assets/images/certificates/thumbs/NPTEL_Introduction_to_Machine_Learning.webp" loading="lazy" width="700" height="495" decoding="async"
+                        data-full="assets/images/certificates/NPTEL_Introduction_to_Machine_Learning.webp" alt="NPTEL Introduction to Machine Learning" onclick="openLightbox(this)">
+                    <div class="cert-name">NPTEL – Introduction to Machine Learning</div>
                 </div>
-                <div class="cert-card" data-category="coursera">
-                    <img src="assets/images/certificates/Coursera/Core Java.png.webp" loading="lazy" alt="Core Java"
-                        onclick="openLightbox(this)">
-                    <div class="cert-name">Core Java</div>
-                </div>
-                <div class="cert-card" data-category="coursera">
-                    <img src="assets/images/certificates/Coursera/DS_orientation.png.webp" loading="lazy"
-                        alt="DS Orientation" onclick="openLightbox(this)">
-                    <div class="cert-name">Data Science Orientation</div>
-                </div>
-                <div class="cert-card" data-category="coursera">
-                    <img src="assets/images/certificates/Coursera/DSA_packt.png.webp" loading="lazy" alt="DSA Packt"
-                        onclick="openLightbox(this)">
-                    <div class="cert-name">DSA with Python</div>
-                </div>
-                <div class="cert-card" data-category="coursera">
-                    <img src="assets/images/certificates/Coursera/funda_dsa.png.webp" loading="lazy"
-                        alt="Fundamentals of DSA" onclick="openLightbox(this)">
-                    <div class="cert-name">Fundamentals of DSA</div>
-                </div>
-                <div class="cert-card" data-category="coursera">
-                    <img src="assets/images/certificates/Coursera/Google_get_started_python.png.webp" loading="lazy"
-                        alt="Google Python" onclick="openLightbox(this)">
-                    <div class="cert-name">Google Python Crash Course</div>
-                </div>
-                <div class="cert-card" data-category="coursera">
-                    <img src="assets/images/certificates/Coursera/IBM_data_analysis_py.png.webp" loading="lazy"
-                        alt="IBM Data Analysis" onclick="openLightbox(this)">
-                    <div class="cert-name">IBM Data Analysis with Python</div>
-                </div>
-                <div class="cert-card" data-category="coursera">
-                    <img src="assets/images/certificates/Coursera/IBM_data_visual_py.png.webp" loading="lazy"
-                        alt="IBM Data Visualization" onclick="openLightbox(this)">
-                    <div class="cert-name">Data Visualization with Python</div>
-                </div>
-                <div class="cert-card" data-category="coursera">
-                    <img src="assets/images/certificates/Coursera/IBM_dataScience.png.webp" loading="lazy"
-                        alt="IBM Data Science" onclick="openLightbox(this)">
+                <div class="cert-card">
+                    <img src="assets/images/certificates/thumbs/Coursera/IBM_dataScience.png.webp" loading="lazy" width="700" height="542" decoding="async"
+                        data-full="assets/images/certificates/Coursera/IBM_dataScience.png.webp" alt="IBM Data Science Professional Certificate" onclick="openLightbox(this)">
                     <div class="cert-name">IBM Data Science Professional</div>
                 </div>
-                <div class="cert-card" data-category="coursera">
-                    <img src="assets/images/certificates/Coursera/IBM_ds_methodolgy.png.webp" loading="lazy"
-                        alt="IBM DS Methodology" onclick="openLightbox(this)">
-                    <div class="cert-name">Data Science Methodology</div>
+                <div class="cert-card">
+                    <img src="assets/images/certificates/thumbs/Coursera/IBM_ML_with_py.png.webp" loading="lazy" width="700" height="542" decoding="async"
+                        data-full="assets/images/certificates/Coursera/IBM_ML_with_py.png.webp" alt="IBM Machine Learning with Python" onclick="openLightbox(this)">
+                    <div class="cert-name">IBM Machine Learning with Python</div>
                 </div>
-                <div class="cert-card" data-category="coursera">
-                    <img src="assets/images/certificates/Coursera/IBM_ML_with_py.png.webp" loading="lazy"
-                        alt="IBM ML with Python" onclick="openLightbox(this)">
-                    <div class="cert-name">Machine Learning with Python</div>
+                <div class="cert-card">
+                    <img src="assets/images/certificates/thumbs/Oracle_Agentic_AI_Certified_Foundations_Associate.webp" loading="lazy" width="700" height="541" decoding="async"
+                        data-full="assets/images/certificates/Oracle_Agentic_AI_Certified_Foundations_Associate.webp" alt="Oracle Agentic AI Certified Foundations Associate" onclick="openLightbox(this)">
+                    <div class="cert-name">Oracle Agentic AI Foundations</div>
                 </div>
-                <div class="cert-card" data-category="coursera">
-                    <img src="assets/images/certificates/Coursera/IBM_py_ai_ds_develop.png.webp" loading="lazy"
-                        alt="IBM AI DS Developer" onclick="openLightbox(this)">
-                    <div class="cert-name">Python AI DS Developer</div>
-                </div>
-                <div class="cert-card" data-category="coursera">
-                    <img src="assets/images/certificates/Coursera/IBM_py_projectds.png.webp" loading="lazy"
-                        alt="IBM Project DS" onclick="openLightbox(this)">
-                    <div class="cert-name">Python for Data Science Project</div>
-                </div>
-                <div class="cert-card" data-category="coursera">
-                    <img src="assets/images/certificates/Coursera/IBM_tools_for_ds.png.webp" loading="lazy"
-                        alt="IBM Tools for DS" onclick="openLightbox(this)">
-                    <div class="cert-name">Tools for Data Science</div>
-                </div>
-                <div class="cert-card" data-category="coursera">
-                    <img src="assets/images/certificates/Coursera/SE.png.webp" loading="lazy" alt="Software Engineering"
-                        onclick="openLightbox(this)">
-                    <div class="cert-name">Software Engineering</div>
-                </div>
-                <div class="cert-card" data-category="coursera">
-                    <img src="assets/images/certificates/Coursera/Webapp_built_PHP.png.webp" loading="lazy"
-                        alt="Web App with PHP" onclick="openLightbox(this)">
-                    <div class="cert-name">Web App with PHP</div>
-                </div>
-
-                <!-- Events Certificates -->
-                <div class="cert-card" data-category="events">
-                    <img src="assets/images/certificates/Events/AI-Workshop.png.webp" loading="lazy" alt="AI Workshop"
-                        onclick="openLightbox(this)">
-                    <div class="cert-name">AI Workshop</div>
-                </div>
-                <div class="cert-card" data-category="events">
-                    <img src="assets/images/certificates/Events/Beam_Bender_NonTech.png.webp" loading="lazy"
-                        alt="Beam Bender NonTech" onclick="openLightbox(this)">
-                    <div class="cert-name">Beam Bender Non-Tech</div>
-                </div>
-                <div class="cert-card" data-category="events">
-                    <img src="assets/images/certificates/Events/Code_Quest.png.webp" loading="lazy" alt="Code Quest"
-                        onclick="openLightbox(this)">
-                    <div class="cert-name">Code Quest</div>
-                </div>
-                <div class="cert-card" data-category="events">
-                    <img src="assets/images/certificates/Events/Quantum_Computing.png.webp" loading="lazy"
-                        alt="Quantum Computing" onclick="openLightbox(this)">
-                    <div class="cert-name">Quantum Computing</div>
-                </div>
-
-                <!-- Others Certificates -->
-                <div class="cert-card" data-category="others">
-                    <img src="assets/images/certificates/Others Certificate/AVLON_Cullinary_art.png.webp" loading="lazy"
-                        alt="Culinary Art" onclick="openLightbox(this)">
-                    <div class="cert-name">Culinary Arts</div>
-                </div>
-                <div class="cert-card" data-category="others">
-                    <img src="assets/images/certificates/Others Certificate/Bug_arena.png.webp" loading="lazy"
-                        alt="Bug Arena" onclick="openLightbox(this)">
-                    <div class="cert-name">Bug Arena</div>
-                </div>
-                <div class="cert-card" data-category="others">
-                    <img src="assets/images/certificates/Others Certificate/Edunet_Foundation_Greenskills_AI.png.webp"
-                        loading="lazy" alt="Edunet AI" onclick="openLightbox(this)">
+                <div class="cert-card">
+                    <img src="assets/images/certificates/thumbs/Others Certificate/Edunet_Foundation_Greenskills_AI.png.webp" loading="lazy" width="700" height="493" decoding="async"
+                        data-full="assets/images/certificates/Others Certificate/Edunet_Foundation_Greenskills_AI.png.webp" alt="Edunet AI Foundation" onclick="openLightbox(this)">
                     <div class="cert-name">Edunet AI Foundation</div>
                 </div>
-                <div class="cert-card" data-category="others">
-                    <img src="assets/images/certificates/Others Certificate/LINGAYS_Banking_Finance.png.webp"
-                        loading="lazy" alt="Banking & Finance" onclick="openLightbox(this)">
-                    <div class="cert-name">Banking & Finance</div>
-                </div>
-                <div class="cert-card" data-category="others">
-                    <img src="assets/images/certificates/Others Certificate/SQL_Island.png.webp" loading="lazy"
-                        alt="SQL Island" onclick="openLightbox(this)">
-                    <div class="cert-name">SQL Island</div>
-                </div>
-                <div class="cert-card" data-category="others">
-                    <img src="assets/images/certificates/Others Certificate/Tata_Crucible.png.webp" loading="lazy"
-                        alt="Tata Crucible" onclick="openLightbox(this)">
-                    <div class="cert-name">Tata Crucible</div>
-                </div>
-                <div class="cert-card" data-category="others">
-                    <img src="assets/images/certificates/Others Certificate/Unstop_management.png.webp" loading="lazy"
-                        alt="Unstop Management" onclick="openLightbox(this)">
-                    <div class="cert-name">Unstop Management</div>
-                </div>
-                <div class="cert-card" data-category="others">
-                    <img src="assets/images/certificates/Others Certificate/Screenshot 2026-05-23 140424.png.webp" loading="lazy"
-                        alt="Certificate Course in Programming (C, C++)" onclick="openLightbox(this)">
+                <div class="cert-card">
+                    <img src="assets/images/certificates/thumbs/Others Certificate/Screenshot 2026-05-23 140424.png.webp" loading="lazy" width="664" height="860" decoding="async"
+                        data-full="assets/images/certificates/Others Certificate/Screenshot 2026-05-23 140424.png.webp" alt="Certificate Course in Programming (C, C++)" onclick="openLightbox(this)">
                     <div class="cert-name">Certificate Course in Programming (C, C++)</div>
+                </div>
+                <div class="cert-card">
+                    <img src="assets/images/certificates/thumbs/Coursera/DSA_packt.png.webp" loading="lazy" width="700" height="540" decoding="async"
+                        data-full="assets/images/certificates/Coursera/DSA_packt.png.webp" alt="Foundations of Data Structures and Algorithm Analysis (Packt)" onclick="openLightbox(this)">
+                    <div class="cert-name">Foundations of Data Structures & Algorithm Analysis</div>
+                </div>
+                <div class="cert-card">
+                    <img src="assets/images/certificates/thumbs/Python_Essentials_for_MLOps.webp" loading="lazy" width="700" height="541" decoding="async"
+                        data-full="assets/images/certificates/Python_Essentials_for_MLOps.webp" alt="Python Essentials for MLOps (Duke University)" onclick="openLightbox(this)">
+                    <div class="cert-name">Python Essentials for MLOps</div>
+                </div>
+                <div class="cert-card">
+                    <img src="assets/images/certificates/thumbs/TCS_Tech_Day.webp" loading="lazy" width="700" height="495" decoding="async"
+                        data-full="assets/images/certificates/TCS_Tech_Day.webp" alt="TCS Tech Day certificate" onclick="openLightbox(this)">
+                    <div class="cert-name">TCS Tech Day</div>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Lightbox for certificate viewing -->
-    <div class="lightbox" id="lightbox" onclick="closeLightbox()">
-        <img id="lightbox-img" src="" alt="Certificate">
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Certificate preview"
+        onclick="closeLightbox()">
+        <img id="lightbox-img" alt="Certificate preview">
     </div>
 
     <!-- Education & Coding Profiles -->
@@ -557,7 +529,9 @@
                 <!-- School -->
                 <div class="edu-card-full">
                     <div class="edu-img-full">
-                        <img src="assets/images/Hebron_School.webp" alt="Hebron Secondary and Higher Secondary School">
+                        <img src="assets/images/Hebron_School.webp"
+                            alt="Hebron Secondary and Higher Secondary School" width="474" height="317"
+                            loading="lazy" decoding="async">
                     </div>
                     <div class="edu-info-full">
                         <span class="edu-badge">School Education</span>
@@ -579,13 +553,14 @@
 
                 <!-- Arrow -->
                 <div class="edu-arrow">
-                    <i class="fas fa-chevron-right"></i>
+                    <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-chevron-right"></use></svg>
                 </div>
 
                 <!-- College -->
                 <div class="edu-card-full">
                     <div class="edu-img-full">
-                        <img src="assets/images/CHARUSAT_GATE.webp" alt="DEPSTAR - CHARUSAT">
+                        <img src="assets/images/CHARUSAT_GATE.webp" alt="DEPSTAR - CHARUSAT campus gate"
+                            width="900" height="402" loading="lazy" decoding="async">
                     </div>
                     <div class="edu-info-full">
                         <span class="edu-badge">Higher Education</span>
@@ -603,12 +578,10 @@
             </div>
 
             <div class="coding-profiles">
-                <h3><i class="fas fa-code"></i> Coding Profiles</h3>
+                <h3><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-code"></use></svg> Coding Profiles</h3>
                 <div class="profile-links">
-                    <a href="https://leetcode.com/u/YugUmrania07" target="_blank" class="profile-badge"><i
-                            class="fas fa-code"></i> LeetCode</a>
-                    <a href="https://hackerrank.com/profile/24dcs140" target="_blank" class="profile-badge"><i
-                            class="fas fa-terminal"></i> HackerRank</a>
+                    <a href="https://leetcode.com/u/YugUmrania07" target="_blank" class="profile-badge" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-code"></use></svg> LeetCode</a>
+                    <a href="https://hackerrank.com/profile/24dcs140" target="_blank" class="profile-badge" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-terminal"></use></svg> HackerRank</a>
                 </div>
             </div>
         </div>
@@ -617,25 +590,26 @@
     <!-- Contact Section -->
     <section id="contact" class="contact section">
         <div class="container">
-            <h2 class="section-title">Get In Touch</h2>
+            <h2 class="section-title">Let's Connect</h2>
+            <p class="contact-subtitle">Open to internships, collaborations, ML and AI projects. Feel free to reach out.</p>
             <div class="contact-wrapper">
                 <div class="contact-info">
                     <div class="info-item">
-                        <i class="fas fa-envelope"></i>
+                        <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-envelope"></use></svg>
                         <span>umraniayug4507@gmail.com</span>
                     </div>
                     <div class="info-item">
-                        <i class="fab fa-linkedin"></i>
+                        <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-linkedin"></use></svg>
                         <a href="https://linkedin.com/in/yug-umrania-368816331"
-                            target="_blank">linkedin.com/in/yug-umrania-368816331</a>
+                            target="_blank" rel="noopener noreferrer">linkedin.com/in/yug-umrania-368816331</a>
                     </div>
                     <div class="info-item">
-                        <i class="fab fa-github"></i>
-                        <a href="https://github.com/YugUmrania" target="_blank">github.com/YugUmrania</a>
+                        <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-github"></use></svg>
+                        <a href="https://github.com/YugUmrania" target="_blank" rel="noopener noreferrer">github.com/YugUmrania</a>
                     </div>
                     <div class="info-item">
-                        <i class="fab fa-twitter"></i>
-                        <a href="https://x.com/YugUmrania45" target="_blank">YugUmrania45</a>
+                        <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-twitter"></use></svg>
+                        <a href="https://x.com/YugUmrania45" target="_blank" rel="noopener noreferrer">YugUmrania45</a>
                     </div>
                 </div>
 
@@ -644,14 +618,15 @@
                     <input type="text" id="name" name="name" placeholder="Your Name" required>
                     <input type="email" id="email" name="email" placeholder="Your Email" required>
                     <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
-                    <button type="submit" class="btn btn-primary">Send Message</button>
+                    <button type="submit" class="btn btn-primary" id="submitButton">Send Message</button>
                 </form>
+                <p class="form-error" id="formError" role="alert" hidden>Could not send your message. Please email me directly at umraniayug4507@gmail.com.</p>
                 <div class="thank-you-message" id="thankYouMessage" style="display: none;">
                     <div class="thank-you-content">
-                        <i class="fas fa-check-circle"></i>
+                        <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-check-circle"></use></svg>
                         <h3>Thank You!</h3>
                         <p>Thanks for connecting with me, <span id="thankYouName"></span>!</p>
-                        <p>I've received your message and will get back to you soon.</p>
+                        <p>I've received your message and will reply shortly.</p>
                         <button type="button" class="btn btn-secondary" onclick="resetForm()">Send Another
                             Message</button>
                     </div>
@@ -659,19 +634,24 @@
             </div>
         </div>
     </section>
+    </main>
 
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
             <div class="footer-social">
-                <a href="mailto:umraniayug4507@gmail.com" target="_blank" aria-label="Email">
-                    <i class="fas fa-envelope"></i></a>
-                <a href="https://github.com/YugUmrania" target="_blank" aria-label="GitHub">
-                    <i class="fab fa-github"></i></a>
-                <a href="https://linkedin.com/in/yug-umrania-368816331" target="_blank" aria-label="LinkedIn">
-                    <i class="fab fa-linkedin"></i></a>
-                <a href="https://x.com/YugUmrania45" target="_blank" aria-label="Twitter">
-                    <i class="fab fa-twitter"></i></a>
+                <a href="mailto:umraniayug4507@gmail.com" target="_blank" aria-label="Email" data-social="email"
+                    rel="noopener noreferrer">
+                    <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-envelope"></use></svg></a>
+                <a href="https://github.com/YugUmrania" target="_blank" aria-label="GitHub" data-social="github"
+                    rel="noopener noreferrer">
+                    <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-github"></use></svg></a>
+                <a href="https://linkedin.com/in/yug-umrania-368816331" target="_blank" aria-label="LinkedIn"
+                    data-social="linkedin" rel="noopener noreferrer">
+                    <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-linkedin"></use></svg></a>
+                <a href="https://x.com/YugUmrania45" target="_blank" aria-label="Twitter" data-social="twitter"
+                    rel="noopener noreferrer">
+                    <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-twitter"></use></svg></a>
             </div>
             <p>Designed & Built by <strong>Yug Umrania</strong> &copy; 2026</p>
         </div>
@@ -679,57 +659,66 @@
 
     <!-- Back to Top Button -->
     <button class="back-to-top" id="backToTop" aria-label="Back to top">
-        <i class="fas fa-arrow-up"></i>
+        <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-up"></use></svg>
     </button>
 
-    <script src="js/script.js"></script>
     <script>
         // Typing Effect Configuration
         const phrases = [
-            "Aspiring AI/ML Engineer",
-            "Data Science Enthusiast",
-            "CSE Student at CHARUSAT"
+            "AI/ML Engineering Student",
+            "Machine Learning & Data Science",
+            "Open to Internships"
         ];
-        let phraseIndex = 0;
-        let charIndex = 0;
-        let isDeleting = false;
-        let typingSpeed = 100;
-        const deleteSpeed = 50;
-        const pauseTime = 2000;
+        const heroSubtitle = document.getElementById('hero-subtitle');
 
-        function typeEffect() {
-            const currentPhrase = phrases[phraseIndex];
-            const heroSubtitle = document.getElementById('hero-subtitle');
+        // Reduced-motion users, and anyone with JS disabled, keep the full first phrase.
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            heroSubtitle.textContent = phrases[0];
+        } else {
+            let phraseIndex = 0;
+            let charIndex = phrases[0].length;
+            let isDeleting = true;
+            let typingSpeed = 100;
+            const deleteSpeed = 40;
+            const pauseTime = 2000;
 
-            if (isDeleting) {
-                heroSubtitle.textContent = currentPhrase.substring(0, charIndex - 1);
-                charIndex--;
-                typingSpeed = deleteSpeed;
-            } else {
-                heroSubtitle.textContent = currentPhrase.substring(0, charIndex + 1);
-                charIndex++;
-                typingSpeed = 100;
+            function typeEffect() {
+                const currentPhrase = phrases[phraseIndex];
+
+                if (isDeleting) {
+                    charIndex--;
+                    typingSpeed = deleteSpeed;
+                } else {
+                    charIndex++;
+                    typingSpeed = 100;
+                }
+                heroSubtitle.textContent = currentPhrase.substring(0, charIndex);
+
+                if (!isDeleting && charIndex === currentPhrase.length) {
+                    typingSpeed = pauseTime;
+                    isDeleting = true;
+                } else if (isDeleting && charIndex === 0) {
+                    isDeleting = false;
+                    phraseIndex = (phraseIndex + 1) % phrases.length;
+                    charIndex = 1;
+                    heroSubtitle.textContent = phrases[phraseIndex].substring(0, 1);
+                    typingSpeed = 100;
+                }
+
+                setTimeout(typeEffect, typingSpeed);
             }
 
-            if (!isDeleting && charIndex === currentPhrase.length) {
-                typingSpeed = pauseTime;
-                isDeleting = true;
-            } else if (isDeleting && charIndex === 0) {
-                isDeleting = false;
-                phraseIndex = (phraseIndex + 1) % phrases.length;
-                typingSpeed = 500;
-            }
-
-            setTimeout(typeEffect, typingSpeed);
+            // The complete first phrase is already in the HTML, so there is no blank "|" on slow loads.
+            setTimeout(typeEffect, 2000);
         }
-
-        document.addEventListener('DOMContentLoaded', typeEffect);
     </script>
     <script>
         function openLightbox(imgElement) {
             const lightbox = document.getElementById('lightbox');
             const lightboxImg = document.getElementById('lightbox-img');
-            lightboxImg.src = imgElement.src;
+            // Grid uses a small thumbnail; the lightbox loads the full-size image only when opened.
+            lightboxImg.src = imgElement.dataset.full || imgElement.src;
+            lightboxImg.alt = imgElement.alt;
             lightbox.classList.add('active');
         }
         function closeLightbox() {
@@ -737,6 +726,17 @@
         }
         document.addEventListener('keydown', function (e) {
             if (e.key === 'Escape') closeLightbox();
+        });
+        // Make the clickable certificate thumbnails keyboard accessible.
+        document.querySelectorAll('.cert-card img').forEach(img => {
+            img.setAttribute('tabindex', '0');
+            img.setAttribute('role', 'button');
+            img.addEventListener('keydown', function (e) {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    openLightbox(this);
+                }
+            });
         });
     </script>
     <script>
@@ -750,7 +750,7 @@
 
         if (savedTheme === 'dark' || (!savedTheme && systemPrefersDark)) {
             html.setAttribute('data-theme', 'dark');
-            themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
+            themeToggle.innerHTML = '<svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-sun"></use></svg>';
         }
 
         themeToggle.addEventListener('click', () => {
@@ -760,11 +760,11 @@
             if (newTheme === 'dark') {
                 html.setAttribute('data-theme', 'dark');
                 localStorage.setItem('theme', 'dark');
-                themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
+                themeToggle.innerHTML = '<svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-sun"></use></svg>';
             } else {
                 html.removeAttribute('data-theme');
                 localStorage.setItem('theme', 'light');
-                themeToggle.innerHTML = '<i class="fas fa-moon"></i>';
+                themeToggle.innerHTML = '<svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-moon"></use></svg>';
             }
         });
 
@@ -779,9 +779,51 @@
             }
         });
 
+        let topScrollFrame = null;
+
+        function stopTopScroll() {
+            if (topScrollFrame !== null) {
+                cancelAnimationFrame(topScrollFrame);
+                topScrollFrame = null;
+                document.documentElement.style.scrollBehavior = '';
+            }
+        }
+
         backToTop.addEventListener('click', () => {
-            window.scrollTo({ top: 0, behavior: 'smooth' });
+            stopTopScroll();
+            const start = window.scrollY || document.documentElement.scrollTop;
+            if (start === 0) return;
+
+            // Reduced-motion users get an instant jump instead of an animation.
+            if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                document.documentElement.style.scrollBehavior = 'auto';
+                window.scrollTo(0, 0);
+                document.documentElement.style.scrollBehavior = '';
+                return;
+            }
+
+            // Override the CSS `scroll-behavior: smooth` so each frame lands exactly.
+            document.documentElement.style.scrollBehavior = 'auto';
+            const duration = 1500;
+            const startedAt = performance.now();
+            const easeInOutCubic = t => t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+
+            function step(now) {
+                const progress = Math.min((now - startedAt) / duration, 1);
+                window.scrollTo(0, start * (1 - easeInOutCubic(progress)));
+                if (progress < 1) {
+                    topScrollFrame = requestAnimationFrame(step);
+                } else {
+                    topScrollFrame = null;
+                    document.documentElement.style.scrollBehavior = '';
+                }
+            }
+            topScrollFrame = requestAnimationFrame(step);
         });
+
+        // Let the user take over immediately if they scroll during the animation.
+        window.addEventListener('wheel', stopTopScroll, { passive: true });
+        window.addEventListener('touchstart', stopTopScroll, { passive: true });
 
         // Skill Progress Bars Animation
         const skillObserver = new IntersectionObserver((entries) => {
@@ -802,18 +844,6 @@
         });
     </script>
 
-    <!-- Live Demo Modal -->
-    <div id="liveDemoModal" class="modal-overlay" onclick="closeLiveDemoModal()">
-        <div class="modal-content" onclick="event.stopPropagation()">
-            <button class="modal-close" onclick="closeLiveDemoModal()">&times;</button>
-            <div class="modal-icon">
-                <i class="fas fa-check-circle"></i>
-            </div>
-            <h3>Live Production</h3>
-            <p>You are currently accessing the Live Production of the project. Thank you for your visit.</p>
-            <button class="modal-btn" onclick="closeLiveDemoModal()">Got it!</button>
-        </div>
-    </div>
 </body>
 
 </html>

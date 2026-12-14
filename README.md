@@ -14,12 +14,12 @@
 - 📱 **Fully responsive** — mobile hamburger menu, fluid grid layouts for all screen sizes
 - 🧭 **Smart navbar** — hides on scroll down, reappears on scroll up (Samsung-style UX)
 - 🖼️ **Certificate lightbox** — click any certificate to view it fullscreen; press `Esc` to close
-- 🔍 **Certificate filter** — instantly filter by Coursera, Events, or Others
+- 🏅 **Curated certificates** — 9 selected credentials with a fullscreen lightbox
 - 🎓 **Education timeline** — horizontal card layout with real stats (CGPA, grades, highlights)
 - 🎯 **Scroll reveal animations** — elements fade in using Intersection Observer API
 - 🔗 **Smooth scrolling** — works across all browsers including older Safari
 - 🌫️ **Backdrop blur navbar** — glassmorphism effect with shadow on scroll
-- 📂 **Lazy loading** — all 27 certificate images load on demand for faster performance
+- 📂 **Lazy loading** — certificate thumbnails load on demand; full images open in the lightbox
 - 📩 **Contact form + social links** — email, LinkedIn, GitHub, Twitter in one section
 
 ---
@@ -36,7 +36,7 @@ portfolio/
 │   └── style.css                       # All styles — layout, animations, responsive
 │
 ├── js/
-│   └── script.js                       # Navbar scroll, mobile menu, filter, reveal
+│   └── script.js                       # Navbar, mobile menu, reveal, form handling
 │
 └── assets/
     ├── images/
@@ -47,11 +47,16 @@ portfolio/
     │   ├── Hebron_School.webp          # School image (Education section)
     │   ├── CHARUSAT_GATE.webp          # College image (Education section)
     │   └── certificates/
-    │       ├── Coursera/               # 16 Coursera certificates (.webp)
-    │       ├── Events/                 # 4 Event certificates (.webp)
-    │       └── Others Certificate/    # 7 Other certificates (.webp)
+    │       ├── NPTEL_Introduction_to_Machine_Learning.webp/.pdf
+    │       ├── Oracle_Agentic_AI_Certified_Foundations_Associate.webp/.pdf
+    │       ├── Python_Essentials_for_MLOps.webp/.pdf
+    │       ├── TCS_Tech_Day.png/.webp
+    │       ├── Coursera/               # originals, not all displayed
+    │       ├── Events/                # originals, not all displayed
+    │       ├── Others Certificate/    # originals, not all displayed
+    │       └── thumbs/                # thumbnails for displayed cards
     └── resume/
-        └── resume.pdf                  # Downloadable resume
+        └── Yug_Umrania_Resume.pdf      # Downloadable resume
 ```
 
 ---
@@ -65,7 +70,7 @@ portfolio/
 | 3 | **About Me** | Story cards — The Work, What Drives Me, The Vision + interest tags |
 | 4 | **Skills** | 4 categorized skill cards + professional skill tags |
 | 5 | **Projects** | 3 project cards with tech stack badges and GitHub links |
-| 6 | **Certificates** | 27 certificates with filter tabs + fullscreen lightbox |
+| 6 | **Certificates** | 9 curated certificates + fullscreen lightbox |
 | 7 | **Education** | Horizontal flow — Hebron School → DEPSTAR CHARUSAT with stats |
 | 8 | **Coding Profiles** | LeetCode & HackerRank badge links |
 | 9 | **Contact** | Email, LinkedIn, GitHub, Twitter + contact form |
@@ -79,9 +84,9 @@ portfolio/
 |---|---|
 | **HTML5** | Semantic page structure, accessibility |
 | **CSS3** | Flexbox & Grid layouts, animations, responsive design |
-| **Vanilla JavaScript** | Smart navbar, typing effect, scroll reveal, mobile menu, certificate filter, lightbox |
+| **Vanilla JavaScript** | Smart navbar, typing effect, scroll reveal, mobile menu, contact form, lightbox |
 | **Google Fonts** | Poppins (headings) + Inter (body) — loaded via CDN |
-| **Font Awesome 6** | All icons via CDN |
+| **Inline SVG sprite** | All icons, no external request |
 
 > ✅ **Zero frameworks. Zero build steps. Zero npm installs.** Open `index.html` and it works.
 
@@ -113,52 +118,21 @@ This very site — hand-coded from scratch with no templates or frameworks.
 
 ---
 
-## 🎓 Certificates (27 Total)
+## 🎓 Certificates
 
-<details>
-<summary><strong>📘 Coursera — 16 Certificates</strong></summary>
+A curated selection of credentials most relevant to machine learning, data science and programming. The originals of other certificates remain in the repository, but only these nine are shown on the site.
 
-- C for Everyone
-- Core Java
-- Data Science Orientation
-- DSA – Packt
-- Fundamentals of DSA
-- Google – Get Started with Python
-- IBM – Data Analysis with Python
-- IBM – Data Visualization with Python
-- IBM – Data Science (Specialization)
-- IBM – Data Science Methodology
-- IBM – Machine Learning with Python
-- IBM – Python for AI & Data Science Developer
-- IBM – Python Project for Data Science
-- IBM – Tools for Data Science
-- Software Engineering
-- Web App Built with PHP
+- NPTEL – Introduction to Machine Learning
+- IBM Data Science Professional
+- IBM Machine Learning with Python
+- Oracle Agentic AI Certified Foundations Associate
+- Edunet AI Foundation
+- Certificate Course in Programming (C, C++)
+- Foundations of Data Structures & Algorithm Analysis (Packt)
+- Python Essentials for MLOps (Duke University)
+- TCS Tech Day
 
-</details>
-
-<details>
-<summary><strong>🏆 Events — 4 Certificates</strong></summary>
-
-- AI Workshop
-- Beam Bender – Non Tech Event
-- Code Quest
-- Quantum Computing Workshop
-
-</details>
-
-<details>
-<summary><strong>📄 Others — 7 Certificates</strong></summary>
-
-- AVLON – Culinary Art
-- Bug Arena
-- Edunet Foundation – Green Skills AI
-- LINGAY'S – Banking & Finance
-- SQL Island
-- Tata Crucible
-- Unstop – Management
-
-</details>
+Select any certificate on the site to view the full image in the lightbox.
 
 ---
 
@@ -166,12 +140,12 @@ This very site — hand-coded from scratch with no templates or frameworks.
 
 | Token | Value |
 |---|---|
-| Background | `#ffffff` |
-| Section Alternate | `#f9fafb` |
+| Background | `#f8fafc` |
+| Section Alternate | `#f1f5f9` |
 | Primary Accent | `#2563eb` |
 | Primary Hover | `#1d4ed8` |
-| Text – Main | `#111827` |
-| Text – Sub | `#6b7280` |
+| Text – Main | `#0f172a` |
+| Text – Sub | `#475569` |
 | Font – Headings | Poppins 600 / 700 |
 | Font – Body | Inter 400 / 500 / 600 |
 | Transition | `all 0.3s ease` |

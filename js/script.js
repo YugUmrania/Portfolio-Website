@@ -55,8 +55,9 @@ document.addEventListener('DOMContentLoaded', () => {
     // 2. Mobile Menu Toggle
     if (mobileMenu) {
         mobileMenu.addEventListener('click', () => {
-            navLinks.classList.toggle('active');
-            mobileMenu.classList.toggle('is-active');
+            const isOpen = navLinks.classList.toggle('active');
+            mobileMenu.classList.toggle('is-active', isOpen);
+            mobileMenu.setAttribute('aria-expanded', String(isOpen));
         });
     }
 
@@ -66,34 +67,11 @@ document.addEventListener('DOMContentLoaded', () => {
         link.addEventListener('click', () => {
             navLinks.classList.remove('active');
             mobileMenu.classList.remove('is-active');
+            mobileMenu.setAttribute('aria-expanded', 'false');
         });
     });
 
-    // 3. Certificate Filter Functionality
-    const filterBtns = document.querySelectorAll('.filter-btn');
-    const certCards = document.querySelectorAll('.cert-card');
-
-    filterBtns.forEach(btn => {
-        btn.addEventListener('click', () => {
-            // Remove active class from all buttons
-            filterBtns.forEach(b => b.classList.remove('active'));
-            // Add active class to clicked button
-            btn.classList.add('active');
-
-            const filter = btn.getAttribute('data-filter');
-
-            certCards.forEach(card => {
-                const category = card.getAttribute('data-category');
-                if (filter === 'all' || category === filter) {
-                    card.classList.remove('hidden');
-                } else {
-                    card.classList.add('hidden');
-                }
-            });
-        });
-    });
-
-    // 4. Scroll Reveal Animation (Intersection Observer)
+    // 3. Scroll Reveal Animation (Intersection Observer)
     const observerOptions = {
         threshold: 0.1
     };
@@ -107,17 +85,18 @@ document.addEventListener('DOMContentLoaded', () => {
     }, observerOptions);
 
     // Apply observer to elements with .fade-in class
-    const fadeElements = document.querySelectorAll('.fade-in, .skill-card, .project-card, .cert-card, .edu-card, .info-item, .contact-form');
+    const fadeElements = document.querySelectorAll('.fade-in, .skill-card, .project-card, .cert-card, .edu-card-full, .info-item, .contact-form');
     fadeElements.forEach(el => {
         el.classList.add('fade-in');
         observer.observe(el);
     });
 
-    // 5. Smooth Scrolling for Safari/older browsers
+    // 4. Smooth Scrolling for Safari/older browsers
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener('click', function (e) {
-            e.preventDefault();
             const targetId = this.getAttribute('href');
+            if (!targetId || targetId === '#') return;
+            e.preventDefault();
             const targetElement = document.querySelector(targetId);
             if (targetElement) {
                 window.scrollTo({
@@ -128,49 +107,47 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // 6. Contact Form Handling - Netlify Forms (no JS needed, handled by Netlify)
+    // 5. Contact Form Handling - Netlify Forms
     const contactForm = document.getElementById('contactForm');
     const thankYouMessage = document.getElementById('thankYouMessage');
     const thankYouName = document.getElementById('thankYouName');
+    const formError = document.getElementById('formError');
+    const submitButton = document.getElementById('submitButton');
 
     if (contactForm) {
-        contactForm.addEventListener('submit', function (e) {
+        contactForm.addEventListener('submit', async function (e) {
             e.preventDefault();
-            const formData = new FormData(contactForm);
-            fetch('/', {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-                body: new URLSearchParams(formData).toString()
-            }).then(() => {
-                const name = document.getElementById('name').value.trim();
-                thankYouName.textContent = name;
+            formError.hidden = true;
+            submitButton.disabled = true;
+            submitButton.textContent = 'Sending…';
+
+            try {
+                const formData = new FormData(contactForm);
+                const response = await fetch('/', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                    body: new URLSearchParams(formData).toString()
+                });
+                if (!response.ok) throw new Error(`Form submission failed: ${response.status}`);
+
+                thankYouName.textContent = document.getElementById('name').value.trim();
                 contactForm.style.display = 'none';
                 thankYouMessage.style.display = 'block';
-            }).catch((error) => {
-                console.error('Error:', error);
-            });
+            } catch (error) {
+                console.error('Contact form error:', error);
+                formError.hidden = false;
+            } finally {
+                submitButton.disabled = false;
+                submitButton.textContent = 'Send Message';
+            }
         });
     }
 });
 
-// 7. Live Demo Modal
-function showLiveDemoModal() {
-    document.getElementById('liveDemoModal').classList.add('active');
-    document.body.style.overflow = 'hidden';
-}
-
-function closeLiveDemoModal() {
-    document.getElementById('liveDemoModal').classList.remove('active');
-    document.body.style.overflow = '';
-}
-
-document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape') closeLiveDemoModal();
-});
-
-// Reset form to send another message
+// 6. Reset form to send another message
 function resetForm() {
     document.getElementById('contactForm').reset();
     document.getElementById('contactForm').style.display = 'block';
     document.getElementById('thankYouMessage').style.display = 'none';
+    document.getElementById('formError').hidden = true;
 }
