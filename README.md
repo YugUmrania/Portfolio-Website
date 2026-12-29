@@ -42,6 +42,7 @@ portfolio/
     ├── images/
     │   ├── profile.jpeg.webp           # Profile photo
     │   ├── Portfolio_image.png         # Portfolio screenshot
+    │   ├── project_rapiddoc.webp       # RapidDoc project preview
     │   ├── project_cardeal.png         # Used Car project thumbnail
     │   ├── E_Commerce.png              # E-Commerce project thumbnail
     │   ├── Hebron_School.webp          # School image (Education section)
@@ -69,7 +70,7 @@ portfolio/
 | 2 | **Hero** | Photo, name, typing animation, tagline, CTA buttons |
 | 3 | **About Me** | Story cards — The Work, What Drives Me, The Vision + interest tags |
 | 4 | **Skills** | 4 categorized skill cards + professional skill tags |
-| 5 | **Projects** | 3 project cards with tech stack badges and GitHub links |
+| 5 | **Projects** | 4 project cards with tech stack badges and GitHub links |
 | 6 | **Certificates** | 9 curated certificates + fullscreen lightbox |
 | 7 | **Education** | Horizontal flow — Hebron School → DEPSTAR CHARUSAT with stats |
 | 8 | **Coding Profiles** | LeetCode & HackerRank badge links |
@@ -94,7 +95,15 @@ portfolio/
 
 ## 🚀 Projects Showcased
 
-### 1. 🚗 Used Car Price Prediction & Insights System
+### 1. 📄 RapidDoc — AI Document Editor
+An NLP-powered document editor that interprets natural language commands to modify PDF and DOCX files without destroying formatting. Includes intent classification, deterministic document editing, summarization, MCQ generation, live preview, and JWT authentication.
+
+**Stack:** Python · FastAPI · React · NLP · MongoDB<br>
+**Repo:** [RapidDoc](https://github.com/Vaghasiya-Jemit-kanaiyalal/RapidDoc)
+
+---
+
+### 2. 🚗 Used Car Price Prediction & Insights System
 A machine learning web application that predicts the resale price of used cars based on inputs like brand, model, year, fuel type, transmission, ownership history, and kilometers driven. Includes data preprocessing, model training, and a custom frontend UI.
 
 **Stack:** Python · Machine Learning · HTML · CSS · JavaScript  
@@ -102,7 +111,7 @@ A machine learning web application that predicts the resale price of used cars b
 
 ---
 
-### 2. 🛒 E-Commerce Inventory Management System
+### 3. 🛒 E-Commerce Inventory Management System
 A C++ console application built with OOP principles — handles product listing, cart management, and order summaries in a simulated e-commerce environment. Built as a team project (3 members).
 
 **Stack:** C++ · Object-Oriented Programming  
@@ -110,7 +119,7 @@ A C++ console application built with OOP principles — handles product listing,
 
 ---
 
-### 3. 🌐 Personal Portfolio Website
+### 4. 🌐 Personal Portfolio Website
 This very site — hand-coded from scratch with no templates or frameworks.
 
 **Stack:** HTML · CSS · JavaScript  
